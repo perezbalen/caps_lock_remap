@@ -4,6 +4,10 @@
   <img src="icons/icon.png" alt="Caps Lock Remap icon" width="128">
 </p>
 
+**[Download Caps Lock Remap v0.1.0-alpha.1 for Windows x64](https://github.com/perezbalen/caps_lock_remap/releases/download/v0.1.0-alpha.1/CapsLockRemap.exe)** · [Release notes](https://github.com/perezbalen/caps_lock_remap/releases/tag/v0.1.0-alpha.1)
+
+Requires the [.NET 10 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).
+
 Turn Caps Lock into an extra modifier key on Windows 11. Hold it to send **Ctrl + Alt + Shift**, or choose your own combination. Optionally assign a separate action to a quick tap.
 
 For example, **Caps Lock + S** sends **Ctrl + Alt + Shift + S**, ready for shortcuts configured in PowerToys or other applications. Caps Lock Remap supplies the key combination; your shortcut manager decides what it does.
@@ -34,7 +38,7 @@ The app uses the installed runtime rather than bundling it, keeping the executab
 
 ## Getting started
 
-1. Obtain `CapsLockRemap.exe` from a release, if available, or build it using the instructions below.
+1. Download `CapsLockRemap.exe` above or build it using the instructions below.
 2. Exit any AutoHotkey script or other remapper that also handles Caps Lock.
 3. Run `CapsLockRemap.exe`. Settings open on the first launch.
 4. Select your hold modifiers and optional tap action, then choose **Save**.
