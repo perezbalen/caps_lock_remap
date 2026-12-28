@@ -13,11 +13,25 @@ internal sealed class SettingsForm : Form
     {
         Result = config;
         Text = "Caps Lock Remap — Settings"; Icon = AppIcon.Load();
+        SuspendLayout();
+        AutoScaleDimensions = new SizeF(96, 96);
         AutoScaleMode = AutoScaleMode.Dpi;
-        ClientSize = new Size(460, 330); MinimumSize = new Size(460, 330);
+        AutoSize = true;
+        AutoSizeMode = AutoSizeMode.GrowAndShrink;
+        FormBorderStyle = FormBorderStyle.FixedDialog;
+        MaximizeBox = false;
         StartPosition = FormStartPosition.CenterScreen;
-        var layout = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.TopDown, WrapContents = false, Padding = new Padding(18), AutoScroll = true };
-        var modifiers = new FlowLayoutPanel { AutoSize = true };
+        var layout = new FlowLayoutPanel
+        {
+            AutoSize = true,
+            AutoSizeMode = AutoSizeMode.GrowAndShrink,
+            MinimumSize = new Size(340, 0),
+            FlowDirection = FlowDirection.TopDown,
+            WrapContents = false,
+            Padding = new Padding(14),
+            Margin = Padding.Empty
+        };
+        var modifiers = new FlowLayoutPanel { AutoSize = true, WrapContents = false };
         modifiers.Controls.AddRange([ctrl, alt, shift, win]);
         ctrl.Checked = config.Control; alt.Checked = config.Alt; shift.Checked = config.Shift; win.Checked = config.Windows;
         // An unbound list keeps selection stable when the form's binding context is created.
@@ -30,7 +44,7 @@ internal sealed class SettingsForm : Form
         layout.Controls.Add(new Label { Text = "Tap action (cancelled by another key):", AutoSize = true }); layout.Controls.Add(tap);
         layout.Controls.Add(new Label { Text = "Maximum tap duration (milliseconds):", AutoSize = true }); layout.Controls.Add(timing);
         layout.Controls.Add(new Label { Text = "Closing this window leaves the app in the tray.", AutoSize = true, Margin = new Padding(0, 14, 0, 14) });
-        var buttons = new FlowLayoutPanel { AutoSize = true };
+        var buttons = new FlowLayoutPanel { AutoSize = true, WrapContents = false };
         var save = new Button { Text = "Save", AutoSize = true };
         var cancel = new Button { Text = "Cancel", DialogResult = DialogResult.Cancel, AutoSize = true };
         save.Click += (_, _) =>
@@ -41,5 +55,6 @@ internal sealed class SettingsForm : Form
         };
         buttons.Controls.AddRange([save, cancel]); layout.Controls.Add(buttons); Controls.Add(layout);
         AcceptButton = save; CancelButton = cancel;
+        ResumeLayout(true);
     }
 }
