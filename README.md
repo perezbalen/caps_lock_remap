@@ -6,13 +6,13 @@
 
 Use Caps Lock to make keyboard shortcuts easier to press. By default, holding **Caps Lock** is like holding **Ctrl + Alt + Shift** together. You can also give a quick tap a separate job, like pressing **Esc**.
 
-**[Download Caps Lock Remap for Windows 11 x64](https://github.com/perezbalen/caps_lock_remap/releases/download/v0.1.0-alpha.1/CapsLockRemap.exe)** · [Alpha v0.1.0-alpha.1](https://github.com/perezbalen/caps_lock_remap/releases/tag/v0.1.0-alpha.1)
+**[Download Caps Lock Remap for Windows 11 x64](https://github.com/perezbalen/caps_lock_remap/releases/download/v0.1.0-alpha.2/CapsLockRemap.exe)** · [Alpha v0.1.0-alpha.2](https://github.com/perezbalen/caps_lock_remap/releases/tag/v0.1.0-alpha.2)
 
 This is an early test version. You can turn it off at any time to get normal Caps Lock behavior back.
 
 ## Install and start
 
-1. If you don’t already have it, install the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Under **.NET Desktop Runtime**, choose **Windows x64**.
+1. Install the [.NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) only if you don’t already have it.
 2. Download **CapsLockRemap.exe** above and save it in a folder where you want to keep it. The app needs no separate installer.
 3. Close any other app or script that changes what Caps Lock does.
 4. Double-click **CapsLockRemap.exe**. Settings opens the first time you run it.
